@@ -1,0 +1,3 @@
+https://urlhaus.abuse.ch/downloads/hostfile/
+https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt
+https://raw.githubusercontent.com/blocklistproject/Lists/master/scam.txt

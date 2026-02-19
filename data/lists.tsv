@@ -1,0 +1,16 @@
+name	category	focus	url	upstream_repo
+HaGeZi Light	Balanced	Ads+Tracking baseline	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt	hagezi/dns-blocklists
+HaGeZi Pro	Balanced+	Broad coverage, low breakage	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt	hagezi/dns-blocklists
+HaGeZi Ultimate	Aggressive	Maximum blocking, more breakage risk	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt	hagezi/dns-blocklists
+OISD Small	Balanced	Low-breakage all-in-one	https://small.oisd.nl/	-
+OISD Big	Balanced+	Wider all-in-one	https://big.oisd.nl/	-
+1Hosts Lite	Balanced	General ads/trackers	https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/adblock.txt	badmojr/1Hosts
+1Hosts Xtra	Aggressive	Very strict filtering	https://raw.githubusercontent.com/badmojr/1Hosts/master/Xtra/adblock.txt	badmojr/1Hosts
+StevenBlack Hosts	General	Conservative hosts baseline	https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts	StevenBlack/hosts
+The Block List Project Ads	Ads	Ad-serving domains	https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt	blocklistproject/Lists
+The Block List Project Tracking	Tracking	Tracker domains	https://raw.githubusercontent.com/blocklistproject/Lists/master/tracking.txt	blocklistproject/Lists
+The Block List Project Malware	Security	Malware domains	https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt	blocklistproject/Lists
+The Block List Project Scam	Security	Scam domains	https://raw.githubusercontent.com/blocklistproject/Lists/master/scam.txt	blocklistproject/Lists
+URLhaus Hostfile	Security	Active malware C2/payload domains	https://urlhaus.abuse.ch/downloads/hostfile/	-
+AdAway Hosts	General	Mobile-oriented ad blocking hosts	https://adaway.org/hosts.txt	AdAway/adaway.github.io
+GoodbyeAds	Aggressive	Broad ad/tracker domains	https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt	jerryn70/GoodbyeAds

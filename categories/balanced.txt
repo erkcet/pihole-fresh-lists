@@ -1,0 +1,3 @@
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt
+https://small.oisd.nl/
+https://urlhaus.abuse.ch/downloads/hostfile/

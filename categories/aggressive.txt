@@ -1,0 +1,4 @@
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt
+https://big.oisd.nl/
+https://raw.githubusercontent.com/badmojr/1Hosts/master/Xtra/adblock.txt
+https://urlhaus.abuse.ch/downloads/hostfile/

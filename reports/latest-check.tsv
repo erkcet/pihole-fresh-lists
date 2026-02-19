@@ -1,0 +1,16 @@
+name	category	focus	status	lines	pi_hole_like_lines	last_modified	repo_pushed_at	url
+HaGeZi Light	Balanced	Ads+Tracking baseline	200	60089	60076	-	2026-02-19T19:00:09Z	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt
+HaGeZi Pro	Balanced+	Broad coverage, low breakage	200	184650	184637	-	2026-02-19T19:00:09Z	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt
+HaGeZi Ultimate	Aggressive	Maximum blocking, more breakage risk	200	271606	271593	-	2026-02-19T19:00:09Z	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt
+OISD Small	Balanced	Low-breakage all-in-one	200	57785	57774	Thu, 19 Feb 2026 22:18:27 GMT	-	https://small.oisd.nl/
+OISD Big	Balanced+	Wider all-in-one	503	0	0	-	-	https://big.oisd.nl/
+1Hosts Lite	Balanced	General ads/trackers	200	93070	93054	-	2026-02-19T08:17:55Z	https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/adblock.txt
+1Hosts Xtra	Aggressive	Very strict filtering	200	944689	944673	-	2026-02-19T08:17:55Z	https://raw.githubusercontent.com/badmojr/1Hosts/master/Xtra/adblock.txt
+StevenBlack Hosts	General	Conservative hosts baseline	200	87695	80560	-	2026-02-19T14:45:15Z	https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+The Block List Project Ads	Ads	Ad-serving domains	200	154567	154554	-	2026-02-16T06:32:59Z	https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt
+The Block List Project Tracking	Tracking	Tracker domains	200	15083	15070	-	2026-02-16T06:32:59Z	https://raw.githubusercontent.com/blocklistproject/Lists/master/tracking.txt
+The Block List Project Malware	Security	Malware domains	200	435233	435220	-	2026-02-16T06:32:59Z	https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt
+The Block List Project Scam	Security	Scam domains	200	1287	1272	-	2026-02-16T06:32:59Z	https://raw.githubusercontent.com/blocklistproject/Lists/master/scam.txt
+URLhaus Hostfile	Security	Active malware C2/payload domains	200	690	682	Thu, 19 Feb 2026 22:50:03 GMT	-	https://urlhaus.abuse.ch/downloads/hostfile/
+AdAway Hosts	General	Mobile-oriented ad blocking hosts	200	10607	6541	Sun, 28 Dec 2025 15:49:34 GMT	2025-12-28T15:49:01Z	https://adaway.org/hosts.txt
+GoodbyeAds	Aggressive	Broad ad/tracker domains	200	277873	277835	-	2024-11-22T07:43:23Z	https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt
